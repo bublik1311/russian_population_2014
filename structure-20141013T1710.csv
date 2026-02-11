@@ -1,0 +1,9 @@
+"field name","russian description","english description",format
+number,Number,"№ п/п",String
+year,"Year, as of 1st January","Год, на 1 января",String
+kode,"Kode OKTMO / TERSON","Код по ОКТМО / ТЕРСОН",String
+region,"Region of the Russian Federation","Субъект Российской Федерации",String
+municipalities,Municipalities,"Муниципальное образование/Населённый пункт",String
+total,"Total population","Численность населения всего",Integer
+urban,"Urban population","Численность городского населения",Integer
+rural,"Rural population","Численность сельского населения",Integer
